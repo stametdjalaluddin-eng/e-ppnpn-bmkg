@@ -1,0 +1,26 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
